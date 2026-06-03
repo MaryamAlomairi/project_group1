@@ -1,0 +1,3 @@
+TransactionID,AccountNo,CustomerName,AccountType,TransactionType,Amount
+1,1111111,maryam,Savings,Deposit,250.0
+2,1111111,maryam,Savings,Withdraw,600.0
